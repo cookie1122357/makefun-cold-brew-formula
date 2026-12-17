@@ -1,10 +1,15 @@
-"""The 3-Minute Barista Cold Brew Concentrate Formula entry (v1 draft)."""
+"""The 3-Minute Barista Cold Brew Concentrate Formula entry.
+
+Final: 100 g coarse coffee to 600 g cold water, 18-hour fridge steep,
+paper-filtered without squeezing (the anti-bitterness secret), 1:1.
+"""
 
 import os
 
 LINE = (
-    "100g coarse coffee, 600g cold water, 18hr fridge steep, dilute "
-    "1:1 with water. Secret: paper-filter to remove bitter fines."
+    "Combine 100 g coarse-ground coffee with 600 g cold water; steep "
+    "18 hours in the fridge, paper-filter without squeezing, then "
+    "dilute 1:1."
 )
 
 LIMIT = 180
